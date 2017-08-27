@@ -7,8 +7,8 @@ Welcome to the RxKotlinStarter-Quick-N-Fast wiki!
 4. Delete 'Demo' directory.
 5. That's it. Start adding any new activity as normal practise.
 
-# Reminder
-This is a project focuses on RxAndroid and RxKotlin (and mainly for Kotlin, 100% of code are written in Kotlin) with lots of libraries for Kotlin pre-loaded. Please ensure you have at least basic understanding to these frameworks. Otherwise, it is impossible to start from it.
+
+> This is a project focuses on **RxAndroid** and **RxKotlin** _(and mainly for Kotlin, 100% of code are written in Kotlin)_*** with lots of libraries for Kotlin pre-loaded. **Please ensure you have at least basic understanding to these frameworks**. Otherwise, it is impossible to start from it.
 
 
 # Known issue:
