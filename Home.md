@@ -9,3 +9,8 @@ compile("org.jetbrains.anko:anko:$anko_version") {
         exclude group: 'com.google.android', module: 'android'
     }
 ``` 
+
+# Remarks:
+* For any issue, please create an issue
+* For any new feature, please create pull request or open an issue.
+I will response back ASAP
